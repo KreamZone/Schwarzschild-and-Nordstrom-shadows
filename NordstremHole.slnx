@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NordstremHole.vcxproj" Id="c32763dd-5be5-46ae-a97b-c6800d5ffe9e" />
+</Solution>
